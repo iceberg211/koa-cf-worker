@@ -5,8 +5,10 @@ pnpm-lock.yaml
 # Build outputs
 dist/
 build/
+public/
 *.js
 *.js.map
+!webpack.config.js
 
 # Environment variables
 .env

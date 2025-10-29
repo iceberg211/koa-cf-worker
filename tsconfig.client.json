@@ -1,0 +1,12 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "jsx": "react-jsx",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "target": "es2015",
+    "module": "esnext"
+  },
+  "include": ["src/client/**/*", "src/components/**/*"],
+  "exclude": ["node_modules"]
+}

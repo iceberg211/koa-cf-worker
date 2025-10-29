@@ -7,6 +7,12 @@
   // Node.js 兼容性设置
   "compatibility_flags": ["nodejs_compat"],
 
+  // 静态资源配置（Cloudflare Assets）
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS"
+  },
+
   // 环境变量配置
   "vars": {
     "NODE_ENV": "production"
